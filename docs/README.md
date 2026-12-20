@@ -21,3 +21,4 @@
 ## [commands](../commands/) — Claude Code 명령어
 
 - [`ko-edit`](../commands/ko-edit.md) — 이력서와 포트폴리오의 한국어 문장을 교정하는 `/ko-edit` 명령어. 교정 기록 381건을 사례로 담고 있다.
+- [`multi-agent`](../commands/multi-agent.md) — Orca 탭을 9칸 에이전트 팀(Claude, Codex)으로 나누고 이 세션을 코디네이터로 만드는 `/multi-agent` 명령어. 설정 스크립트까지 파일 하나에 들어 있다.
