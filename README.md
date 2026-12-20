@@ -13,6 +13,7 @@ AI가 나처럼 생각하고 일하도록 돕는 엔지니어링 플레이북입
 | [`docs/workflows/`](docs/workflows/) | 일하는 순서와 절차 — "어떤 순서로 하는가" |
 | [`docs/conventions/`](docs/conventions/) | 코드·커밋·문서 규칙 — "어떤 모양으로 하는가" |
 | [`docs/decisions/`](docs/decisions/) | 내린 결정과 그 이유 — "무엇을 골랐고 왜인가" |
+| [`commands/`](commands/) | Claude Code에서 바로 쓰는 명령어 — `.claude/commands/`에 복사해 사용 |
 | [`templates/`](templates/) | 새 문서를 쓸 때 복사하는 틀 |
 | [`AGENTS.md`](AGENTS.md) | AI가 이 저장소를 읽는 방법 |
 
