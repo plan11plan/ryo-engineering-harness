@@ -27,3 +27,7 @@
 ## [skills](../skills/) — 스킬
 
 - [`write-pr`](../skills/write-pr/SKILL.md) — PR 제목과 본문을 쓰는 스킬. 문제 발견 경로, 대안 검토, 구조도, 코드 발췌를 넣는다. 완성된 모양은 [`example.md`](../skills/write-pr/example.md)에 있다.
+
+## [agent-workflow](../agent-workflow/) — 에이전트 워크플로우
+
+- [`agent-workflow`](../agent-workflow/README.md) — 시작 문서를 받아 결과물을 제출하는 과제용 워크플로우. 개발자는 코디네이터 Agent하고만 대화하고, 만들기·검사·반박은 서로 다른 Agent(Claude, Codex)가 맡는다.

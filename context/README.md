@@ -15,3 +15,4 @@
 - [`commands/multi-agent.md`](commands/multi-agent.md)
 - [`commands/multi-agent-setup-prompt.md`](commands/multi-agent-setup-prompt.md)
 - [`skills/write-pr/SKILL.md`](skills/write-pr/SKILL.md)
+- [`agent-workflow/`](agent-workflow/README.md)
