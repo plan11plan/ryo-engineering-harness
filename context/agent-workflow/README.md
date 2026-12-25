@@ -32,3 +32,8 @@ AI와 끝까지 개발하면서도 판단과 검증은 AI에게 통째로 맡기
 ## 변경 기록
 
 - 2026-12-25: 처음 올림
+- 2026-12-25: Ryo가 준 수정본(`ai-agent-workflow.zip`)으로 바꿈
+  - 요구사항을 먼저 묻고 기록하는 `grill` 스킬과 요구사항 문서 양식 `docs/REQUIREMENTS.md`가 새로 들어왔다. 에이전트 지침 여섯 개와 `AGENTS.md`, `README.md`, `workflow.png`도 수정본으로 바꿨다. 위 "올릴 때 정한 것"의 `coordinator.md` 두 가지는 수정본에도 반영되어 있다.
+  - "불필요한 파일은 빼"라는 Ryo의 요청에 따라 `install.sh`는 올리지 않았다. `template/`을 복사하면 같은 배치가 되기 때문이다. My Friend(AI)가 고른 것이다.
+  - `README.md`의 설치 안내는 `install.sh` 대신 복사 명령과 직접 맞출 것으로 바꿨다. 지침 파일은 수정본 그대로다.
+  - 에이전트를 실제로 돌려 보지는 않았다.

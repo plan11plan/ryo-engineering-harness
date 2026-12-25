@@ -30,4 +30,4 @@
 
 ## [agent-workflow](../agent-workflow/) — 에이전트 워크플로우
 
-- [`agent-workflow`](../agent-workflow/README.md) — 시작 문서를 받아 결과물을 제출하는 과제용 워크플로우. 개발자는 코디네이터 Agent하고만 대화하고, 만들기·검사·반박은 서로 다른 Agent(Claude, Codex)가 맡는다.
+- [`agent-workflow`](../agent-workflow/README.md) — 시작 문서를 받아 결과물을 제출하거나 PR로 만드는 워크플로우. 개발자는 코디네이터 Agent하고만 대화하고, 만들기·검사·반박은 서로 다른 Agent(Claude, Codex)가 맡는다.
